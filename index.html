@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Produsele noastre</title>
+<meta name="claude:search" content="Un magazin online demonstrativ în română cu produse pentru școală. Poți căuta, sorta și adăuga în coș. Design închis la culoare cu accente colorate, în stilul magazinelor online de electronice.">
+<link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src = "script.js" defer></script>
+</head>
+<body>
+<header><div class="bar">
+<span class="logo">Modernschool</span> <img src="Screenshot 2026-12-10 172526.png" alt="logo" class="logo-img" >
+<input id="q" type="search" placeholder="Caută un produs" aria-label="Caută un produs">
+<button id="go">Coș (<span id="n">0</span>)</button>
+</div></header>
+<main>
+<div class="top"><h1>Produsele noastre</h1>
+<select id="s" aria-label="Sortare"><option value="">Recomandate</option><option value="1">Preț crescător</option><option value="-1">Preț descrescător</option></select></div>
+<div class="grid" id="g"></div>
+<aside id="cos"><h2>Coșul tău</h2><ul id="l"></ul><p id="t"></p><p></p><button onclick="golesteCos()">Trimite comanda</button></aside>
+<p style="color:#a18d8d;margin-top:14px">*Magazin demonstrativ: prețurile sunt exemple și nu se pot plasa comenzi.</p>
+</main>
+</body>
+</html>
