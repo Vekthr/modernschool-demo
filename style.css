@@ -1,0 +1,108 @@
+/* Paleta din prezentarea Modernschool */
+:root{color-scheme:dark;--bg:#46494f;--card:#1b212b;--card2:#141922;--ink:#0e1116;--txt:#fff;--mut:#9a9eb0;--soft:#d0d2da;
+--lime:#c6ff3d;--cyan:#22d3ee;--pink:#ff6b9d;--amber:#ffb800}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.5 Calibri,Carlito,Arial,sans-serif}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+h1,h2,h3{line-height:1.15}
+label{display:block;color:var(--lime);font-weight:700;font-size:14px}
+
+.top{background:var(--ink);padding:15px 5%;font-size:14px;display:flex;justify-content:space-between;gap:12px}
+.header{max-width:100%;margin:auto;padding:20px 25px;display:flex;align-items:center;position: sticky;top: 0;background: var(--card);}
+.logo{display:flex;align-items:center;gap:12px;color:var(--txt);text-decoration:none;font-weight:700;font-size:26px;line-height:1.1}
+.logo-icon{width:54px;height:54px;flex-shrink:0}
+.blue{display:block;color:var(--lime);font-size:12px;font-weight:400}
+.search{flex:1;display:flex;height:46px;background:var(--card);border-radius:10px;overflow:hidden}
+.search input{flex:1;min-width:0;border:0;background:none;padding:0 16px}
+.search input::placeholder{color:var(--mut)}
+.search button{width:54px;border:0;background:var(--lime);color:var(--ink);font-size:24px;cursor:pointer}
+.cart-open{border:0;border-radius:10px;background:var(--card);padding:11px 15px;font-weight:700;cursor:pointer;white-space:nowrap}
+.cart-open b{display:inline-block;min-width:25px;margin-left:6px;border-radius:20px;background:var(--lime);color:var(--ink);text-align:center}
+nav{display:flex;gap:32px;max-width:1150px;margin:auto;padding:0 0 8px}
+nav a,footer>a:last-child{color:var(--txt);text-decoration:none;font-weight:700}
+nav a:hover,footer>a:last-child:hover{color:var(--lime)}
+main{max-width:1200px;margin:auto;padding:0 25px}
+
+/* Hero: ca primul slide */
+.hero{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:30px;padding:48px 0 56px}
+h1{font-size:clamp(40px,6vw,64px);margin:10px 0}
+h1 em{font-style:normal}
+.hero p{color:var(--lime);font-size:20px;max-width:440px}
+.checks{margin-top:22px;color:var(--soft);font-size:15px}
+.hero-art{display:grid;place-items:center}
+.hero-logo{width:min(280px,80%)}
+.btn{display:inline-flex;align-items:center;gap:16px;border:0;border-radius:10px;background:var(--lime);color:var(--ink);padding:12px 22px;font-weight:700;text-decoration:none;cursor:pointer}
+.btn:hover,.add:hover{filter:brightness(1.12)}
+
+/* Carduri cu cercuri colorate, ca pașii din prezentare */
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:56px}
+.benefits div{display:grid;grid-template-columns:48px 1fr;column-gap:12px;align-items:center;background:var(--card);border-radius:12px;padding:18px;font-size:0}
+.benefits div::before{content:"1";grid-row:span 2;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:var(--ink);font:700 19px Calibri,Carlito,Arial,sans-serif}
+.benefits div:nth-child(2)::before{content:"2";background:var(--cyan)}
+.benefits div:nth-child(3)::before{content:"3";background:var(--pink)}
+.benefits div:nth-child(4)::before{content:"4";background:var(--amber)}
+.benefits b{grid-column:2;font-size:18px}
+.benefits small{grid-column:2;font-size:14px;color:var(--mut)}
+
+/* Banda lime, ca slide-ul „Risc și soluții” */
+.offer{display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--lime);color:var(--ink);border-radius:14px;padding:30px 5%;margin-bottom:60px}
+.offer label{color:var(--ink)}
+.offer h2{font-size:32px;margin:6px 0}
+.white{background:var(--ink);color:#fff}
+.discount{flex-shrink:0;width:140px;height:140px;border-radius:50%;background:var(--ink);color:var(--lime);border:8px solid #fff;display:grid;place-content:center;text-align:center;font-size:36px;font-weight:700;line-height:1}
+.discount small{font-size:11px;margin-top:4px}
+
+.section{margin-bottom:64px}
+.heading{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.heading h2{font-size:36px;margin:4px 0}
+.heading p{margin:0;color:var(--soft)}
+select{background:var(--card);border:0;border-radius:10px;padding:11px 14px}
+.products{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
+.product{--c:var(--lime);display:flex;flex-direction:column;background:var(--card);border-radius:12px;overflow:hidden}
+.product:nth-child(5n+2){--c:var(--cyan)}
+.product:nth-child(5n+3){--c:var(--pink)}
+.product:nth-child(5n+4){--c:var(--amber)}
+.product-art{position:relative;height:150px;display:grid;place-items:center;background:var(--card2);border-top:6px solid var(--c);font-size:60px}
+.product-art .tag{position:absolute;top:10px;left:10px;border-radius:20px;background:var(--c);color:var(--ink);padding:1px 10px;font-size:13px;font-weight:700}
+.product-info{flex:1;display:flex;flex-direction:column;padding:14px}
+.product-info .category-name{font-size:13px;color:var(--c)}
+.product-info h3{margin:4px 0;font-size:18px}
+.product-info p{flex:1;margin:0 0 12px;color:var(--mut);font-size:14px}
+.price-row{display:flex;flex-direction:column;gap:10px}
+.price{color:var(--lime);font-size:24px;font-weight:700}
+.add{width:100%;border:0;border-radius:8px;background:var(--lime);color:var(--ink);padding:8px;font-weight:700;cursor:pointer}
+.empty{text-align:center;padding:30px}
+
+.about{display:flex;gap:24px;align-items:center;background:var(--card);border-radius:14px;padding:30px 5%;margin-bottom:55px}
+.about h2{font-size:30px;margin:4px 0}
+.about p{margin:0;color:var(--mut)}
+.spark{flex-shrink:0;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:var(--ink);font-size:32px}
+footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;background:var(--ink);padding:24px max(25px,calc((100% - 1150px)/2));color:var(--mut)}
+
+.shade{position:fixed;inset:0;background:#0e1116b3;opacity:0;visibility:hidden;transition:.25s;z-index:5}
+.shade.show{opacity:1;visibility:visible}
+.drawer{position:fixed;top:0;right:0;width:min(420px,100%);height:100%;display:flex;flex-direction:column;padding:24px;background:var(--card);z-index:6;transform:translateX(100%);visibility:hidden;transition:.25s}
+.drawer.show{transform:none;visibility:visible}
+.drawer-head{display:flex;justify-content:space-between;align-items:center}
+.drawer h2{margin:4px 0}
+.x{border:0;background:none;font-size:30px;cursor:pointer}
+.cart-items{flex:1;overflow:auto;padding:14px 0}
+.empty-cart{text-align:center;margin-top:60px;color:var(--mut)}
+.empty-cart small{display:block}
+.cart-line{display:grid;grid-template-columns:48px 1fr auto;gap:10px;align-items:center;background:var(--card2);border-radius:10px;padding:10px;margin-bottom:8px}
+.cart-line small{display:block;color:var(--mut)}
+.cart-emoji{width:46px;height:46px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:24px}
+.qty{display:flex;align-items:center;gap:8px;margin-top:5px}
+.qty button{min-width:26px;border:0;border-radius:6px;background:var(--bg);cursor:pointer}
+.total{display:flex;justify-content:space-between;margin-bottom:14px;font-size:22px}
+.total b{color:var(--lime)}
+.checkout{width:100%;justify-content:center}
+.drawer-bottom>small{display:block;text-align:center;margin-top:10px;color:var(--mut)}
+.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);background:var(--lime);color:var(--ink);font-weight:700;border-radius:10px;padding:11px 18px;opacity:0;pointer-events:none;transition:.2s;z-index:10}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:900px){.header{flex-wrap:wrap;gap:14px}.search{order:3;flex-basis:100%}.cart-open{margin-left:auto}nav{padding:0 25px 8px}.products{grid-template-columns:repeat(3,1fr)}.benefits{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.top span{display:none}.header{padding:15px}.logo{font-size:21px}.logo-icon{width:44px;height:44px}.blue{font-size:10px}nav{justify-content:space-between;gap:8px;padding:0 15px 8px}main{padding:0 15px}.hero{grid-template-columns:1fr;padding:28px 0 36px}.hero-logo{width:190px}.benefits{grid-template-columns:1fr}.products{grid-template-columns:repeat(2,1fr);gap:10px}.offer{flex-direction:column;align-items:flex-start}.about{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
